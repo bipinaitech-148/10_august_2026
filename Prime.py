@@ -1,9 +1,14 @@
-num=int(input("Enter a number :"))
-if num==1:
-    print(num,  " is not a prime number ")
-    
-for i in range(2,(num+1)):
-    if num%1==0:
-        print(num,"is not a prime number")
-    else:
-        print(num,"is a prime number")
+no = int(input("enter the number = "))
+is_prime = True
+if no == 1 or no == 0:
+    is_prime = False
+
+for i in range(2, no):
+    if no % i == 0:
+        is_prime = False
+        break
+
+if is_prime:
+    print(f"{no} is a prime number")
+else:
+    print(f"{no} is not a prime number")
